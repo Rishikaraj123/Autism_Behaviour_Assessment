@@ -1,0 +1,106 @@
+# ============================================================
+# SECRETS / COOKIES
+# ============================================================
+
+*.cookies
+cookies.txt
+www.youtube.com_cookies.txt
+youtube.com_cookies.txt
+
+# Any cookie files anywhere in project
+**/*cookies*.txt
+**/*cookie*.txt
+
+
+# ============================================================
+# RAW DATASETS / DOWNLOADED MEDIA
+# ============================================================
+
+# Downloaded ASBD videos
+data/raw/asbd/videos/
+
+# Downloaded SSBD videos
+data/raw/ssbd/ssbd-release/videos/
+
+# AV-ASD original videos
+data/raw/av-asd/**/dataset/original_videos/
+
+# AV-ASD extracted clips
+data/raw/av-asd/**/dataset/clips_video/
+data/raw/av-asd/**/dataset/clips_audio/
+
+# MMASD raw dataset
+data/raw/mmasd/
+
+# General raw media
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+
+
+# ============================================================
+# LARGE DATASET ARCHIVES
+# ============================================================
+
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+
+
+# ============================================================
+# PYTHON
+# ============================================================
+
+__pycache__/
+*.py[cod]
+*.pyo
+
+.pytest_cache/
+.mypy_cache/
+
+
+# ============================================================
+# VIRTUAL ENVIRONMENTS
+# ============================================================
+
+.venv/
+venv/
+env/
+
+
+# ============================================================
+# JUPYTER
+# ============================================================
+
+.ipynb_checkpoints/
+
+
+# ============================================================
+# IDE / EDITOR
+# ============================================================
+
+.vscode/
+.idea/
+
+
+# ============================================================
+# OS FILES
+# ============================================================
+
+.DS_Store
+Thumbs.db
+
+
+# ============================================================
+# TEMPORARY FILES
+# ============================================================
+
+*.tmp
+*.temp
+*.log
